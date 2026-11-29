@@ -317,7 +317,7 @@ function tryPhase2b(ctx, depth1) {
 
 // ---- full solve for one cube: get a solution, then shorten it ----
 function solveCube(cube, budgets) {
-  const B = budgets?.best ?? 6000000;
+  const B = budgets?.best ?? 4500000;
   let best = searchBest(cube, 22, B);
   if (!best) best = searchBest(cube, 24, B * 2);
   return best;
